@@ -1,0 +1,20 @@
+# My Advent of AI Slop entry
+
+A template for [Advent of AI Slop](https://advent-of-slop.quesma.com): one small web page a day, 1 to 24 December
+2026, built with any AI tool and published on your own GitHub Pages. One copy of this template per day.
+
+1. **Use this template** (the green button above) to make your own copy. Owner: you. Visibility: public. Name: the
+   one shown behind the day's door, such as `advent-of-slop-01-living-fishtank`.
+2. In your copy: **Settings > Pages > Source: GitHub Actions**.
+3. Copy the prompt behind the door and give it to your coding agent in this repository.
+
+Step by step, from no GitHub account at all: [how to take part](https://advent-of-slop.quesma.com/start/).
+
+It is Vite and TypeScript with pnpm, and a workflow that publishes every push to `main`. What you build is yours
+to choose. Details for you and your agent: [AGENTS.md](AGENTS.md).
+
+```sh
+pnpm install
+pnpm dev      # http://localhost:5173/
+pnpm build
+```
