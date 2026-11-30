@@ -6,7 +6,7 @@ A template for [Advent of AI Slop](https://advent-of-slop.quesma.com): one small
 1. **Use this template** (the green button above) to make your own copy. Owner: you. Visibility: public. Name: the
    one shown behind the day's door, such as `advent-of-slop-01-living-fishtank`.
 2. Switch on publishing, as below.
-3. Copy the prompt behind the door and give it to your coding agent in this repository.
+3. Tell your coding agent what you want to build, and give it the instructions shown next to the day's idea.
 
 ## Publishing
 
@@ -20,7 +20,7 @@ If a "Publish" run failed before that, open it in the **Actions** tab and press 
 
 ## More
 
-Step by step, from no GitHub account at all: [how to take part](https://advent-of-slop.quesma.com/start/).
+Step by step, from no GitHub account at all: [how to start](https://advent-of-slop.quesma.com/start/).
 
 It is Vite and TypeScript with pnpm, and a workflow that publishes every push to `main`. What you build is yours
 to choose. Details for you and your agent: [AGENTS.md](AGENTS.md).
