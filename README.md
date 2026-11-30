@@ -5,8 +5,20 @@ A template for [Advent of AI Slop](https://advent-of-slop.quesma.com): one small
 
 1. **Use this template** (the green button above) to make your own copy. Owner: you. Visibility: public. Name: the
    one shown behind the day's door, such as `advent-of-slop-01-living-fishtank`.
-2. In your copy: **Settings > Pages > Source: GitHub Actions**.
+2. Switch on publishing, as below.
 3. Copy the prompt behind the door and give it to your coding agent in this repository.
+
+## Publishing
+
+Every push to `main` publishes the page at `https://<you>.github.io/<repository>/`. GitHub needs it switched on
+once per repository:
+
+- **Settings > Pages > Source: GitHub Actions**
+- or, with the GitHub CLI: `gh api -X POST "repos/{owner}/{repo}/pages" -f build_type=workflow`
+
+If a "Publish" run failed before that, open it in the **Actions** tab and press **Re-run all jobs**.
+
+## More
 
 Step by step, from no GitHub account at all: [how to take part](https://advent-of-slop.quesma.com/start/).
 
