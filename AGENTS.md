@@ -7,7 +7,8 @@ One small web page, made for one day of [Advent of AI Slop](https://advent-of-sl
 ## What is here
 
 - `index.html` and `src/main.ts`: the page.
-- `src/badge.ts`: the "Advent of AI Slop" link in the top right corner.
+- `src/badge.ts`: the label in the top right corner, "Advent of AI Slop [Day 1] Living fishtank", which links to the
+  calendar and to the day.
 - `public/preview.png`: the picture shown when the link is shared.
 - `.github/workflows/pages.yml`: publishes the page on GitHub Pages after every push to `main`.
 
@@ -18,7 +19,8 @@ What the page does and how it looks is free: any library, any framework, any sty
 Keep these in `index.html`:
 
 - `<title>`, the description and the `og:` tags, rewritten for what was built.
-- `<advent-badge day="N">` with the day this is for, and the script that loads `src/badge.ts`.
+- `<advent-badge day="N" name="...">` with the day this is for and the title of that day, and the script that loads
+  `src/badge.ts`.
 
 Replace `public/preview.png` with a 1200 by 630 screenshot of the finished page.
 
