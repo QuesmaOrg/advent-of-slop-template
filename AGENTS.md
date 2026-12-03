@@ -29,6 +29,13 @@ The page is served from `https://<login>.github.io/<repository>/`, so:
 - Links and file paths are relative (`./`), never starting with `/`.
 - There is no server. Everything runs in the browser, and anything in the page, API keys included, is public.
 
+## README
+
+Update `README.md` for what was built, briefly:
+
+- Sources: external data, pictures, sounds or similar that the page uses, each with a link.
+- One section on how it was made: the model, the agent, and the tokens used.
+
 ## Commands
 
 ```sh
