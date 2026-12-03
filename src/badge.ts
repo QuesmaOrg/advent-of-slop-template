@@ -1,7 +1,3 @@
-// <advent-badge day="1" name="Living fishtank">: the label in the top right corner, in three parts: "Advent of AI
-// Slop", the number of the day on a red door, and the title of the day. The first links to the calendar, the other
-// two to the door of the day this was made for. It draws itself in a shadow root, so its styles and the page's
-// never touch.
 const site = 'https://advent-of-slop.quesma.com';
 
 const css = `
