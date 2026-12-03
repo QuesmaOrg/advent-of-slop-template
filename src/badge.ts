@@ -1,6 +1,7 @@
-// <advent-badge day="1" name="Living fishtank">: the label in the top right corner, "Advent of AI Slop [Day 1]
-// Living fishtank". Its first part links to the calendar, the rest to the door of the day this was made for.
-// It draws itself in a shadow root, so its styles and the page's never touch.
+// <advent-badge day="1" name="Living fishtank">: the label in the top right corner, in three parts: "Advent of AI
+// Slop", the number of the day on a red door, and the title of the day. The first links to the calendar, the other
+// two to the door of the day this was made for. It draws itself in a shadow root, so its styles and the page's
+// never touch.
 const site = 'https://advent-of-slop.quesma.com';
 
 const css = `
@@ -11,25 +12,33 @@ const css = `
     z-index: 2147483647;
     display: flex;
     flex-wrap: wrap;
-    gap: 0 0.35em;
+    justify-content: flex-end;
     max-width: 100vw;
-    box-sizing: border-box;
-    padding: 0.35rem 0.7rem;
-    border-bottom-left-radius: 0.5rem;
-    background: #b8232f;
+    background: #0f3b2d;
     font: 700 0.8125rem/1.2 system-ui, sans-serif;
   }
   a {
+    padding: 0.35rem 0.6rem;
     color: #f6ecd6;
     text-decoration: none;
   }
   a:hover {
     text-decoration: underline;
   }
+  .site {
+    font-weight: 400;
+  }
+  .day {
+    background: #b8232f;
+  }
+  .name {
+    color: #e2ab2f;
+  }
 `;
 
-const link = (href: string, text: string): HTMLAnchorElement => {
+const link = (part: 'site' | 'day' | 'name', href: string, text: string): HTMLAnchorElement => {
   const anchor = document.createElement('a');
+  anchor.className = part;
   anchor.href = href;
   anchor.textContent = text;
   return anchor;
@@ -48,7 +57,9 @@ class AdventBadge extends HTMLElement {
     const style = document.createElement('style');
     style.textContent = css;
     const label = document.createElement('nav');
-    label.append(link(`${site}/`, 'Advent of AI Slop'), link(`${site}/day/${day}/`, `[Day ${day}] ${name}`));
+    const door = link('day', `${site}/day/${day}/`, String(day));
+    door.setAttribute('aria-label', `Day ${day}`);
+    label.append(link('site', `${site}/`, 'Advent of AI Slop'), door, link('name', `${site}/day/${day}/`, name));
     this.attachShadow({ mode: 'open' }).append(style, label);
   }
 }
