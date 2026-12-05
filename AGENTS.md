@@ -8,7 +8,8 @@ One small web page, made for one day of [Advent of AI Slop](https://advent-of-sl
 
 - `index.html` and `src/main.ts`: the page.
 - `src/badge.ts`: the label in the top right corner, "Advent of AI Slop", the number of the day and its title, which
-  link to the calendar and to the day.
+  link to the calendar and to the day, and "Share", which offers this page to X, LinkedIn, Bluesky and Facebook,
+  or copies its link.
 - `public/preview.png`: the picture shown when the link is shared.
 - `.github/workflows/pages.yml`: publishes the page on GitHub Pages after every push to `main`.
 
